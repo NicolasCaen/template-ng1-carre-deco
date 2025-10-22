@@ -1,0 +1,12 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/theme.json",
+    "version": 3,
+    "slug": "grid-aside-1fr",
+    "title": "grille aside 1fr",
+    "blockTypes": [
+        "core/group"
+    ],
+    "styles": {
+        "css": "position:relative;grid-template-columns: var(--aside-size,200px) 1fr !important; gap: var(--aside-gap,2rem);"
+    }
+}

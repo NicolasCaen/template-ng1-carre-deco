@@ -1,0 +1,282 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/theme.json",
+    "version": 3,
+    "settings": {
+        "appearanceTools": true,
+        "layout": {
+            "contentSize": "1200px",
+            "wideSize": "1440px"
+        },
+  
+        "color": {
+            "palette": [
+                {
+                    "slug": "base",
+                    "name": "Base #ebe8e0",
+                    "color": "#ebe8e0"
+                },
+                {
+                    "slug": "base-2",
+                    "name": "Base 2 #23211f",
+                    "color": "#23211f"
+                },
+                {
+                    "slug": "base-3",
+                    "name": "Base 3 #f8f7f4",
+                    "color": "#f8f7f4"
+                },
+                {
+                    "slug": "base-4",
+                    "name": "Base 4 #B0AD99",
+                    "color": "#B0AD99"
+                },
+                {
+                    "slug": "contrast",
+                    "name": "Contrast #52443C",
+                    "color": "#52443C"
+                },
+                {
+                    "slug": "contrast-2",
+                    "name": "Contrast 2 #9CAB77",
+                    "color": "#9CAB77"
+                },
+                {
+                    "slug": "contrast-3",
+                    "name": "Contrast 3 #CC8A6B",
+                    "color": "#CC8A6B"
+                },
+                {
+                    "slug": "contrast-4",
+                    "name": "Contrast 4 #E3C36C",
+                    "color": "#E3C36C"
+                },
+                {
+                    "slug": "accent",
+                    "name": "Accent #937A63",
+                    "color": "#937A63"
+                },
+                {
+                    "slug": "accent-2",
+                    "name": "Accent-2 #2B231F",
+                    "color": "#2B231F"
+                },
+                {
+                    "slug": "accent-3",
+                    "name": "Accent-3 #E27300",
+                    "color": "#E27300"
+                },
+                {
+                    "slug": "accent-4",
+                    "name": "Accent-4 #E9559B",
+                    "color": "#E9559B"
+                },
+                {
+                    "slug": "transparent",
+                    "name": "transparent",
+                    "color": "transparent"
+                }
+            ],
+            "defaultDuotone": false,
+            "defaultGradients": false,
+            "defaultPalette": false
+        },
+        "typography": {
+            "writingMode": true,
+            "defaultFontSizes": false,
+            "fluid": true,
+            "fontFamilies": [
+				{
+					"name": "Lato",
+					"slug": "first",
+					"fontFamily": "Lato, sans-serif"
+                },
+                {
+					"name": "The Seasons",
+					"slug": "second",
+					"fontFamily": "the-seasons, serif"
+                }
+            ],
+            "fontSizes": [
+                {
+                    "slug": "s",
+                    "name": "s|12",
+                    "fluid": false,
+                    "size": "0.75rem"
+                },
+                {
+                    "slug": "m",
+                    "name": "m|16",
+                    "fluid": false,
+                    "size": "1rem"
+                },
+                {
+                    "slug": "l",
+                    "name": "l|18",
+                    "size": "1.125rem"
+                },
+                {
+                    "slug": "xl",
+                    "name": "xl|48",
+                    "size": "clamp(2rem, 2.5rem + 1.5vw, 3rem)"  
+                },
+                {
+                    "slug": "xxl", 
+                    "name": "xxl|62",
+                    "size": "clamp(2.5rem, 3rem + 2vw, 3.875rem)"
+                }
+            ]
+        },
+        "spacing": {
+            "spacingSizes": [
+                {
+                    "slug": "01",
+                    "name": ".25rem|4",
+                    "size": ".25rem"
+                },
+                {
+                    "slug": "1",
+                    "name": ".5rem|8",
+                    "size": ".5rem"
+                },
+                {
+                    "slug": "11",
+                    "name": ".75rem|12",
+                    "size": ".75rem"
+                },
+                {
+                    "slug": "2",
+                    "name": "1rem|16",
+                    "size": "1rem"
+                },
+                {
+                    "slug": "3",
+                    "name": "1.5rem|24",
+                    "size": "1.5rem"
+                },
+                {
+                    "slug": "4",
+                    "name": "2rem|32",
+                    "size": "2rem"
+                },
+                {
+                    "slug": "5",
+                    "name": "2.5rem|40",
+                    "size": "2.5rem"
+                },
+                {
+                    "slug": "6",
+                    "name": "3rem|48",
+                    "size": "3rem"
+                },
+                {
+                    "slug": "7",
+                    "name": "4.5rem|72",
+                    "size": "4.5rem"
+                },
+                {
+                    "slug": "8",
+                    "name": "7.5rem|120",
+                    "size": "7.5rem"
+                },
+                {
+                    "slug": "9",
+                    "name": "10rem|160",
+                    "size": "10rem"
+                },
+                {
+                    "slug": "10",
+                    "name": "12.5rem|200",
+                    "size": "12.5rem"
+                },
+                {
+                    "slug": "headerheight",
+                    "name": "header height",
+                    "size": "var(--header-height)"
+                }
+            ],
+            "defaultSpacingSizes": false,
+            "units": [
+                "%",
+                "px",
+                "em",
+                "rem",
+                "vh",
+                "vw"
+            ]
+        }
+    },
+    "styles": {
+        "typography": {
+            "fontFamily": "Lato, sans-serif",
+            "fontSize" : "var(--wp--preset--font-size--m)"
+        },
+        "elements": {
+            "heading": {
+                "typography": {
+                    "fontSize": "var(--wp--preset--font-size--xl)",
+                    "fontFamily": "the-seasons, Serif",
+                    "lineHeight": "1"
+                }
+            },
+            "h1": {
+                "typography": {
+                    "fontSize": "var(--wp--preset--font-size--xxl)"
+                },
+                "dimensions": {
+                    "marginBottom": "var(--wp--preset--spacing--4)"
+
+                }
+            },
+            "link": {
+                "color": {
+                    "text": "var(--wp--preset--color--accent-2)"
+                },
+                "typography": {
+                    "textDecoration": "none"
+                }
+            },
+            "button": {
+                "color": {
+                    "text": "var(--wp--preset--color--accent-2)",
+                    "background": "var(--wp--preset--color--base-3)"
+                }
+            }
+        },
+        "color": {
+            "text": "var(--wp--preset--color--accent-2)",
+            "background": "var(--wp--preset--color--base-3)"
+        },
+        "blocks": {
+            "core/heading" :{
+                "spacing": {
+                    "margin":{
+                        "bottom": "var(--wp--preset--spacing--4)"
+                    }
+                }
+            },
+            "core/button": {
+                "border": {
+                    "width": "1px",
+                    "radius": "0px",
+                    "color": "#2B231F",
+                    "style": "solid"
+                },
+                "spacing": {
+                    "padding": {
+                        "top": "var(--wp--preset--spacing--1)",
+                        "right": "var(--wp--preset--spacing--2)",
+                        "bottom": "var(--wp--preset--spacing--1)",
+                        "left": "var(--wp--preset--spacing--2)"
+                    }
+                }
+            }
+        }
+    },
+    	"customTemplates": [
+		{
+			"name": "template-page-text",
+			"title": "Page Texte",
+			"postTypes": ["page"]
+		}
+    ]
+}

@@ -1,0 +1,89 @@
+.wp-block-search__input{
+    background: white !important;
+    border:1px solid #CDDCDF !important;
+
+    padding: .5rem  .75rem !important;
+    max-width: 162px !important;
+}
+.wp-block-search__label{
+    color: var(--wp--preset--color--contrast)    !important;
+    font-weight: 700 !important;
+    font-size: var(--wp--preset--font-size--l) !important;
+    margin-bottom:.25rem !important;
+    display: block;
+    
+}
+.wp-block-search__button{
+    font-size: var(--wp--preset--font-size--l) !important;
+    padding: .75rem !important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 400 !important;
+    height: 40px !important;
+    max-width: 114px !important;      
+}
+.wp-block-query-filter__reset{
+    background: transparent;
+    border:none;
+    padding: 0;
+    text-decoration: underline;
+    font-weight: 700;
+    line-height: 1.325;
+    font-size: 1rem;
+    text-wrap-mode: nowrap;
+    color:var(--wp--preset--color--contrast);
+    margin-top: 0.75rem;
+
+}
+.wp-block-query-filter-taxonomy{
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+.wp-block-query-filter__label{
+    color:var(--wp--preset--color--contrast);
+    font-weight: 700;
+    font-size: var(--wp--preset--font-size--l);
+    margin-top: 1.5rem;
+    margin-bottom: 0.75rem;
+}
+.wp-block-query-filter__term{
+    color:var(--wp--preset--color--contrast);
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+    line-height: 1.22;
+    text-transform: capitalize;
+}
+.wp-block-query-filter__checkbox{
+    border-radius: 0.125rem;
+    border-color: var(--wp--preset--color--accent) !important;
+        &:checked{
+            background-color: var(--wp--preset--color--contrast) !important;
+            border-color: var(--wp--preset--color--contrast) !important;
+            &:before{
+                height: .7rem !important;
+                width: .7rem !important;
+            }
+        
+        }
+    }
+
+.wp-block-query-filter-active-filters__chips{
+    display: flex;
+    flex-wrap: wrap;
+    gap: .25rem;
+    margin-bottom:1.5rem;
+}
+.wp-block-query-filter-chip{
+    padding: .1em .5em;
+   border-radius: 0.125rem;
+    border: 1px solid var(--wp--preset--color--accent);
+
+    &.is-clear-all{
+        margin-left: auto;
+    }
+}

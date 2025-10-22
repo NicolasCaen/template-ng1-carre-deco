@@ -1,0 +1,39 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/theme.json",
+    "version": 3,
+    "slug": "text-only",
+    "title": "Textes",
+    "blockTypes": [
+        "core/group"
+    ],
+    "styles": {
+        "spacing": {
+            "blockGap": "1.5rem"
+
+        },
+        "blocks": {
+            "core/heading" :{
+                "spacing": {
+                    "margin": {
+                        "bottom" : "2.5rem !important",
+                        "top": "2.5rem !important"
+                    }
+                }
+            }
+        },
+        "elements": {
+             "h1": {
+                "typography": {
+                    "fontSize" : "3.5rem"
+                }
+
+            },
+            "h2": {
+                "typography": {
+                    "fontSize" : "2.5rem"
+                }
+               
+            }
+        }
+    }
+}

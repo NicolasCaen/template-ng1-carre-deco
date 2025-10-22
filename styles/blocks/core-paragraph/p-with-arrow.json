@@ -1,0 +1,12 @@
+    {
+        "$schema": "https://schemas.wp.org/trunk/theme.json",
+        "version": 3,
+        "slug": "p-with-arrow",
+        "title": "with arrow",
+        "blockTypes": [
+            "core/paragraph"
+        ],
+    "styles": {
+        "css": "display:flex;width:fit-content; gap: .5em; position:relative; &::after { content: ''; display: inline-block; width: 1em; height: 1em; margin-left: .5em; background: no-repeat center/contain url('/wp-content/themes/ng1-base/assets/images/arrow.svg'); }"
+    }
+}

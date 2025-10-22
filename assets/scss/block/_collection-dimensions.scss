@@ -1,0 +1,10 @@
+.collection-dimensions{
+    >.wp-block-group.is-layout-grid{
+        >.wp-block-group:first-of-type{
+            max-width:480px;
+        }
+        @include m(600){
+            grid-template-columns: 1fr;
+           }
+    }
+}

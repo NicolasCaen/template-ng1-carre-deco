@@ -1,0 +1,34 @@
+.table-taxonomy{
+    &__table{ 
+        width: 100%;
+        border-collapse: collapse;
+    }
+    &__titles{
+        
+    }
+    &__title{
+        line-height: 22px;
+        font-size:1.125rem;
+    }
+    &__row{
+        
+    }
+    &__taxonomy{
+        
+    }
+    .table-taxonomy__row, .table-taxonomy__titles{
+        >td,th{
+            padding:1rem 0;
+            border-bottom:1px solid #EBE8E0;
+            &:first-of-type{
+                text-align: left;
+            }
+            &:last-of-type{
+                text-align: right;
+            }
+
+            text-align: center;
+        }
+
+    }
+}

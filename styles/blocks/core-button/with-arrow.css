@@ -1,0 +1,14 @@
+.wp-block-button.is-style-with-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  background: red;
+}
+.wp-block-button.is-style-with-arrow::after {
+  content: "";
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  margin-left: 0.5em;
+  background: no-repeat center/contain url("/wp-content/themes/ng1-base/assets/images/arrow.svg");
+}

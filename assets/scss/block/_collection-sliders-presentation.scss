@@ -1,0 +1,37 @@
+.collection-sliders-presentation{
+  @include p(1024){
+     padding-left: calc(50px + 2.5rem) !important;
+     padding-right: calc(50px + 2.5rem) !important;
+  }
+ .slick-list{
+        margin-left: calc(-1 * var(--gap, var(--desktop-gap))) !important;
+        margin-right:calc(-1 * var(--gap, var(--desktop-gap))) !important;
+    }
+    .wp-block-up-bk-slick-slider__nav{
+
+         &__arrow{
+             border-radius: 0;
+             background :transparent;
+             border:1px solid currentColor;
+             box-shadow:none;
+             height:50px;
+             width:50px;
+             padding:0;
+             font-size: 2rem;
+             &:hover{
+                 background-color: var(--wp--preset--color--base-4);
+                 color:white;
+                 border-color:var(--wp--preset--color--base-4);
+             }
+            @include p(1024){
+              &--next{
+                  transform: translateX(calc(100% + 1rem)) translateY(-50%) !important;
+              }
+              &--prev{
+                  transform: translateX(calc(-100% - 1rem)) translateY(-50%) !important;
+              }
+            }
+         }
+     }
+
+}

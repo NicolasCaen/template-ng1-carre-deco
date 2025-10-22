@@ -1,0 +1,12 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/theme.json",
+    "version": 3,
+    "slug": "square",
+    "title": "Square",
+    "blockTypes": [
+      "core/gallery"
+    ],
+    "styles": {
+     "css": "position :relative; & figcaption.wp-element-caption{scrollbar-width: none !important;font-size: initial !important;text-align:left!important;padding: 1rem 0!important; text-transform:uppercase !important; text-shadow:none !important;background:transparent !important; color: initial !important;position:absolute;bottom:0; transform: translateY(100%) !important;}; & img{aspect-ratio:1/1;object-fit:cover;object-position:center;};"
+    }
+  }  

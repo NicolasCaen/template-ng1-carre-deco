@@ -1,0 +1,12 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/theme.json",
+    "version": 3,
+    "slug": "with-arrow-simple",
+    "title": "with arrow simple",
+    "blockTypes": [
+        "core/button"
+    ],
+    "styles": {
+        "css": "transition: all .5s;border:none;display: flex; flex-direction: row-reverse; align-items: center; gap: .5rem;&:hover{gap:1rem;} &::before { transform: translateY(0.1em); content: ''; display: inline-block; width: 1em; height: 1em;  background: no-repeat center/contain url('/wp-content/themes/ng1-base/assets/images/arrow.svg'); }"
+    }
+}

@@ -1,0 +1,13 @@
+<?php
+/**
+ * Title: Media-text content no padding | 2.5
+ * Slug: ng1-base/media-text-no-padding-spacing-2-5
+ * Categories: ["media"]
+ * Block Types: ["core/media-text"]
+ */
+?>
+<!-- wp:media-text {"mediaPosition":"right","mediaType":"image","imageFill":true,"useFeaturedImage":true,"className":"media-text-no-padding-spacing-2-5"} -->
+<div class="wp-block-media-text has-media-on-the-right is-stacked-on-mobile is-image-fill-element media-text-no-padding-spacing-2-5"><div class="wp-block-media-text__content"><!-- wp:paragraph {"placeholder":"Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur excepteur sint occaecat cupidatat non proident sunt in culpa qui officia deserunt mollit anim id est laborum lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur excepteur sint occaecat cupidatat non proident sunt in culpa qui officia deserunt mollit anim id est laborum lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor…","className":"media-text-no-padding-spacing-2_5"} -->
+<p class="media-text-no-padding-spacing-2_5">Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur excepteur sint occaecat cupidatat non proident sunt in culpa qui officia deserunt mollit anim id est laborum lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur excepteur sint occaecat cupidatat non proident sunt in culpa qui officia deserunt mollit anim id est laborum lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor…</p>
+<!-- /wp:paragraph --></div><figure class="wp-block-media-text__media"></figure></div>
+<!-- /wp:media-text -->

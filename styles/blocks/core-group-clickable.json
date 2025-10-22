@@ -1,0 +1,12 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/theme.json",
+    "version": 3,
+    "slug": "clickable",
+    "title": "Clickable",
+    "blockTypes": [
+      "core/group"
+    ],
+    "styles": {
+     "css": "position:relative; & a{position:static;} & a::after{content:'';display:block;position:absolute;inset:0;z-index:2;background:transparent;}"
+    }
+  }  

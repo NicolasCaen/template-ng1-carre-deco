@@ -1,0 +1,180 @@
+/*
+Theme Name: ng1-base
+Theme URI:
+Author: GEHIN NIcolas
+Author URI:
+Description: Thème ng1@base
+Version: 1.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: ng1-base
+*/
+@import url("https://use.typekit.net/dss2ymj.css");
+@import 'mixins';
+@import 'form';
+@import 'navigation';
+@import 'filters';
+@import 'block/root';
+@import 'trustindex';
+@include m(600){
+    :root{
+        --wp--preset--spacing--7: 2.5rem;  
+        --wp--preset--spacing--8: 4.5rem;  
+        --wp--preset--spacing--9: 7.5rem;  
+    }
+    .archive .wp-block-spacer{
+        height: 0 !important;
+    }
+}
+.nowrap{
+    white-space: nowrap;
+}
+:where(.wp-site-blocks) > * {
+    margin-block-start: 0 !important;
+    margin-block-end: 0 !important;
+}
+
+.wp-site-blocks>.wp-block-template-part:nth-of-type(1){
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 2;
+    &.fixed{
+        z-index: 10;
+        position: fixed;
+    }
+}
+// .wp-site-blocks>.wp-block-template-part:nth-of-type(2){
+//     position:relative;
+//     z-index: 10;
+// }
+.boucles-2cols{
+    display:grid;
+    grid-template-columns: 300px 1fr;
+}
+.is-position-sticky{
+
+    top: 10vh    ;
+}
+
+.wp-block-post-title{
+     a{text-wrap:nowrap;}
+}
+@include m(800){
+    .wp-block-media-text.is-stacked-on-mobile {
+        grid-template-columns: 100% !important;
+ 
+    >.wp-block-media-text__content{
+        grid-column:1;
+        grid-row: 2;
+    }
+    >.wp-block-media-text__media{
+        grid-column:1;
+        grid-row: 1;
+    }
+}
+}
+
+
+
+.has-modal-open{
+    #filters-open{
+        display:none;
+    }
+}
+.is-style-clickable img{
+    transition: all .5s;
+}
+.is-style-clickable:has(a:hover) img{
+   transform: scale(1.05);
+}
+
+@include m(1024){
+
+    .is-style-responsive-video { 
+        min-height: calc(100vh - 24rem) !important; 
+    }
+}
+@include m(768){
+    .site-footer {
+        nav.wp-block-navigation{
+            margin-top:0;
+        }
+        .wp-block-navigation__container{
+           
+            gap:.25rem !important;
+        }
+        .wp-block-navigation__container,p{
+            margin-top:.25rem !important;
+        }
+    }
+}
+ .wp-block-button__link{
+        transition: all .1s;
+        &:after{
+            transition: all 1s;
+        }
+        &:hover:after{
+                margin-left:.25rem;
+            margin-right:-.25rem;
+        }
+    }
+.is-style-style-3 .is-style-with-arrow-white{
+     .wp-block-button__link{
+transition: background-color .5s;
+     }
+    
+    .wp-block-button__link:hover{
+      
+        background:white !important;
+        border-color:white !important;
+        color:black;
+        &:after{
+            background-image:url(/wp-content/themes/ng1-base/assets/images/arrow.svg);        
+        }
+    }
+}
+.is-style-with-arrow{
+     .wp-block-button__link{
+transition: background-color .5s;
+     }
+    
+    .wp-block-button__link:hover{
+      
+        background:var(--wp--preset--color--contrast) !important;
+        border-color:var(--wp--preset--color--contrast) !important;
+        color:white;
+                &:after{
+            background-image:url(/wp-content/themes/ng1-base/assets/images/arrow-white.svg);        
+        }
+   
+    }
+}
+
+/* Griser visuellement les termes inactifs */
+.wp-block-query-filter__term.inactive label {
+  opacity: 0.5;
+}
+
+/* Optionnel: désactiver les interactions */
+.wp-block-query-filter__term.inactive {
+  pointer-events: none;
+}
+
+/* Optionnel: un style plus subtil */
+.wp-block-query-filter__term.inactive .wp-block-query-filter__checkbox {
+  opacity: 0.5;
+}
+
+.wp-block-separator{
+    border-top:1px solid var(--wp--preset--color--contrast);
+}
+
+.wp-block-up-bk-slick-slider .slick-slider .slick-track{
+    margin-left:0 !important;  
+}
+
+.is-style-with-arrow{
+
+}
