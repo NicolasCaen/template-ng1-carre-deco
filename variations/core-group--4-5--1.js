@@ -2,20 +2,22 @@ wp.domReady( function() {
     wp.blocks.registerBlockVariation(
         'core/group',
         {
-            name: 'Section 10 | 0',
-            title: 'Section 10 | 0',
-            description: 'padding:10rem 0;',
-            keywords: ["Section","group"],
-            icon: wp.element.createElement('span', { dangerouslySetInnerHTML: { __html: "<svg stroke-linejoin=\"round\"  stroke-linecap=\"round\"  viewBox=\"0 0 24 24\"  fill=\"currentColor\" version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\">\n <g id=\"style=fill\" transform=\"translate(44.263 .18533)\">\n  <g id=\"attach\">\n   <path d=\"m-38.241 0.81938c-2.9001 0-5.2349 2.3348-5.2349 5.2349v11.939c0 2.9001 2.3348 5.2349 5.2349 5.2349h11.939c2.9001 0 5.2349-2.3348 5.2349-5.2349v-11.939c0-2.9001-2.3348-5.2349-5.2349-5.2349h-11.939zm-2.33 7.841h16.599c0.9196 0 1.6599 0.7403 1.6599 1.6599v3.4072c0 0.9196-0.7403 1.66-1.6599 1.66h-16.599c-0.9196 0-1.66-0.74036-1.66-1.66v-3.4072c0-0.9196 0.74036-1.6599 1.66-1.6599z\" fill=\"currentColor\" fill-rule=\"evenodd\" stroke-width=\".03\" />\n  </g>\n </g>\n</svg>" } }),
+            name: 'core-group--4-5--1',
+            title: '4.5 | 1',
+            description: 'Padding-top: 7.5rem 1rem;',
+            keywords: ["pixelea","section"],
+            icon: wp.element.createElement('span', { dangerouslySetInnerHTML: { __html: "<svg stroke-linejoin=\"round\"  stroke-linecap=\"round\"  viewBox=\"0 0 24 24\"  fill=\"currentColor\" version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\">\n <g id=\"style=fill\" transform=\"translate(44.263 .18533)\">\n  <g id=\"attach\">\n   <path d=\"m-38.241 0.81938c-2.9001 0-5.2349 2.3348-5.2349 5.2349v11.939c0 2.9001 2.3348 5.2349 5.2349 5.2349h11.939c2.9001 0 5.2349-2.3348 5.2349-5.2349v-11.939c0-2.9001-2.3348-5.2349-5.2349-5.2349h-11.939zm-1.5755 6.3121h15.09c1.3376 0 2.4144 1.0768 2.4144 2.4144v4.956c0 1.3376-1.0768 2.4144-2.4144 2.4144h-15.09c-1.3376 0-2.4145-1.0768-2.4145-2.4144v-4.956c0-1.3376 1.0769-2.4144 2.4145-2.4144z\" fill=\"currentColor\" fill-rule=\"evenodd\" stroke-width=\".03\" />\n  </g>\n </g>\n</svg>" } }),
             category: 'layout',
             attributes: {
+    "metadata": {
+        "name": "Groupe 4.5 | 1"
+    },
     "align": "full",
-    "className": "is-section-10-0",
     "style": {
         "spacing": {
             "padding": {
-                "top": "var:preset|spacing|9",
-                "bottom": "var:preset|spacing|9",
+                "top": "var:preset|spacing|7",
+                "bottom": "var:preset|spacing|7",
                 "left": "var:preset|spacing|2",
                 "right": "var:preset|spacing|2"
             }
@@ -36,13 +38,15 @@ wp.domReady( function() {
     ]
 ],
             example: { attributes: {
+    "metadata": {
+        "name": "Groupe 4.5 | 1"
+    },
     "align": "full",
-    "className": "is-section-10-0",
     "style": {
         "spacing": {
             "padding": {
-                "top": "var:preset|spacing|9",
-                "bottom": "var:preset|spacing|9",
+                "top": "var:preset|spacing|7",
+                "bottom": "var:preset|spacing|7",
                 "left": "var:preset|spacing|2",
                 "right": "var:preset|spacing|2"
             }

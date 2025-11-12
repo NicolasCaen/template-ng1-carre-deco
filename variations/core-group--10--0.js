@@ -2,23 +2,20 @@ wp.domReady( function() {
     wp.blocks.registerBlockVariation(
         'core/group',
         {
-            name: 'Section 10 | 1 | 4.5 | 1',
-            title: 'Section 10 | 1 | 4.5 | 1',
-            description: 'padding : 10rem 1rem 4.5rem 1rem;',
-            keywords: ["pixelea","section","group"],
-            icon: wp.element.createElement('span', { dangerouslySetInnerHTML: { __html: "<svg stroke-linejoin=\"round\"  stroke-linecap=\"round\"  viewBox=\"0 0 24 24\"  fill=\"currentColor\" version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\">\n <g id=\"style=fill\" transform=\"translate(44.263 .18533)\">\n  <g id=\"attach\">\n   <path d=\"m-38.241 0.81938c-2.9001 0-5.2349 2.3348-5.2349 5.2349v11.939c0 2.9001 2.3348 5.2349 5.2349 5.2349h11.939c2.9001 0 5.2349-2.3348 5.2349-5.2349v-11.939c0-2.9001-2.3348-5.2349-5.2349-5.2349h-11.939zm-0.62695 5.8901h13.193c1.8631 0 3.3629 1.4998 3.3629 3.3629v6.9029c0 1.8631-1.4998 3.363-3.3629 3.363h-13.193c-1.8631 0-3.363-1.4999-3.363-3.363v-6.9029c0-1.8631 1.4999-3.3629 3.363-3.3629z\" fill=\"currentColor\" fill-rule=\"evenodd\" stroke-width=\".03\" />\n  </g>\n </g>\n</svg>" } }),
+            name: 'core-group--10--0',
+            title: '10 | 0',
+            description: 'padding:10rem 0;',
+            keywords: ["Section","group"],
+            icon: wp.element.createElement('span', { dangerouslySetInnerHTML: { __html: "<svg stroke-linejoin=\"round\"  stroke-linecap=\"round\"  viewBox=\"0 0 24 24\"  fill=\"currentColor\" version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\">\n <g id=\"style=fill\" transform=\"translate(44.263 .18533)\">\n  <g id=\"attach\">\n   <path d=\"m-38.241 0.81938c-2.9001 0-5.2349 2.3348-5.2349 5.2349v11.939c0 2.9001 2.3348 5.2349 5.2349 5.2349h11.939c2.9001 0 5.2349-2.3348 5.2349-5.2349v-11.939c0-2.9001-2.3348-5.2349-5.2349-5.2349h-11.939zm-2.33 7.841h16.599c0.9196 0 1.6599 0.7403 1.6599 1.6599v3.4072c0 0.9196-0.7403 1.66-1.6599 1.66h-16.599c-0.9196 0-1.66-0.74036-1.66-1.66v-3.4072c0-0.9196 0.74036-1.6599 1.66-1.6599z\" fill=\"currentColor\" fill-rule=\"evenodd\" stroke-width=\".03\" />\n  </g>\n </g>\n</svg>" } }),
             category: 'layout',
             attributes: {
-    "metadata": {
-        "name": "Section 10 | 1 | 4.5 | 1"
-    },
     "align": "full",
-    "className": "section-10-1-4_5-1",
+    "className": "is-section-10-0",
     "style": {
         "spacing": {
             "padding": {
                 "top": "var:preset|spacing|9",
-                "bottom": "var:preset|spacing|7",
+                "bottom": "var:preset|spacing|9",
                 "left": "var:preset|spacing|2",
                 "right": "var:preset|spacing|2"
             }
@@ -39,16 +36,13 @@ wp.domReady( function() {
     ]
 ],
             example: { attributes: {
-    "metadata": {
-        "name": "Section 10 | 1 | 4.5 | 1"
-    },
     "align": "full",
-    "className": "section-10-1-4_5-1",
+    "className": "is-section-10-0",
     "style": {
         "spacing": {
             "padding": {
                 "top": "var:preset|spacing|9",
-                "bottom": "var:preset|spacing|7",
+                "bottom": "var:preset|spacing|9",
                 "left": "var:preset|spacing|2",
                 "right": "var:preset|spacing|2"
             }
