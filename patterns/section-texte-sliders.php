@@ -1,14 +1,14 @@
 <?php
 /**
- * Title: Section Texte Sliders
+ * Title: Carre Deco | Section Texte Sliders
  * Slug: ng1-base/section-texte-sliders
- * Categories: [""]
+ * Categories: ["media"]
  * Block Types: ["core/group"]
  */
 ?>
 <!-- wp:group {"metadata":{"name":"Section Texte Sliders | Style 3"},"align":"full","className":"is-style-style-3 section-texte-sliders","style":{"spacing":{"padding":{"top":"var:preset|spacing|8","bottom":"var:preset|spacing|8","left":"var:preset|spacing|2","right":"var:preset|spacing|2"},"blockGap":"var:preset|spacing|7"}},"layout":{"type":"constrained","contentSize":"1200px","wideSize":"1440px"}} -->
-<div class="wp-block-group alignfull is-style-style-3 section-texte-sliders" style="padding-top:var(--wp--preset--spacing--8);padding-right:var(--wp--preset--spacing--2);padding-bottom:var(--wp--preset--spacing--8);padding-left:var(--wp--preset--spacing--2)"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|7"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"bottom"}} -->
-<div class="wp-block-group"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|4"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull is-style-style-3 section-texte-sliders" style="padding-top:var(--wp--preset--spacing--8);padding-right:var(--wp--preset--spacing--2);padding-bottom:var(--wp--preset--spacing--8);padding-left:var(--wp--preset--spacing--2)"><!-- wp:group {"metadata":{"name":"Rangé Grid"},"className":"group-range-grid","style":{"spacing":{"blockGap":"var:preset|spacing|7"}},"layout":{"type":"flex","flexWrap":"wrap","verticalAlignment":"bottom","justifyContent":"space-between"}} -->
+<div class="wp-block-group group-range-grid"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|4"}},"layout":{"type":"constrained","contentSize":"760px"}} -->
 <div class="wp-block-group"><!-- wp:heading -->
 <h2 class="wp-block-heading">Visitez notre salle d'exposition</h2>
 <!-- /wp:heading -->
@@ -19,11 +19,11 @@
 <!-- /wp:group -->
 
 <!-- wp:buttons {"layout":{"type":"flex","verticalAlignment":"bottom"}} -->
-<div class="wp-block-buttons"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button"></a></div>
+<div class="wp-block-buttons"><!-- wp:button {"className":"is-style-with-arrow-white"} -->
+<div class="wp-block-button is-style-with-arrow-white"><a class="wp-block-button__link wp-element-button" href="https://carre-deco.185-63-173-106.plesk.page/carre-deco/">Découvrir</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group -->
 
-<!-- wp:up-bk/slick-slider {"slides":[{"id":814,"url":"https://carre-deco.local/wp-content/uploads/2025/10/03-POSADAS-sable.jpg","alt":"Illustration de POSADAS Ambiance","caption":""}]} /--></div>
+<!-- wp:up-bk/slick-slider {"slides":[{"id":949,"url":"https://carre-deco.185-63-173-106.plesk.page/wp-content/uploads/2025/10/salle-dexposition.jpg","alt":"Salle D'exposition","caption":""}],"aspectRatio":"2/1","autoHideArrows":true} /--></div>
 <!-- /wp:group -->

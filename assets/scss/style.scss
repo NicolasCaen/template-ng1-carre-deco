@@ -26,6 +26,10 @@ Text Domain: ng1-base
         height: 0 !important;
     }
 }
+.wp-block-cover{
+    background: #2B231F;
+  background: linear-gradient(180deg,rgba(43, 35, 31, 1) 0%, rgba(82, 68, 60, 1) 100%);
+  }
 .nowrap{
     white-space: nowrap;
 }

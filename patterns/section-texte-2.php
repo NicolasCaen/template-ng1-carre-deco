@@ -1,6 +1,6 @@
 <?php
 /**
- * Title: Section Texte 7.5 | 1
+ * Title: Carre Deco | section-texte-2
  * Slug: ng1-base/section-texte-2
  * Categories: ["text"]
  * Block Types: ["core/group"]

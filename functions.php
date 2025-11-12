@@ -2,7 +2,7 @@
 include_once 'functions/enqueue_gsap.php';
 //include_once 'functions/tools.php';
 include_once 'functions/enqueue-theme-scripts.php';
-include_once 'functions/enqueue-gsap-scripts.php';
+//include_once 'functions/enqueue-gsap-scripts.php';
 include_once 'functions/enqueue-parse-block.php';
 include_once 'functions/enqueue-selected-style-js-admin.php';
 

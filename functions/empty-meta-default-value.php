@@ -4,7 +4,7 @@ add_filter( 'get_post_metadata', function( $value, $object_id, $meta_key, $singl
 
 	// Tableau des metas avec leurs valeurs par défaut
 	$defaults = [
-		'titre_2'         => "Imaginez. Visualisez. Réalisez.",
+		'titre_2'         => "Imaginez. Visualisez. Réalisez...",
 		'descriptif_2'      => "Parcourez nos inspirations et laissez-vous guider à travers une multitude d’intérieurs où nos carrelages prennent vie. Découvrez comment chaque modèle s’intègre harmonieusement dans des styles très différents. Que vous recherchiez une ambiance minimaliste, industrielle, naturelle ou audacieuse, nos visuels en situation vous aideront à imaginer le rendu chez vous."
 	];
 
