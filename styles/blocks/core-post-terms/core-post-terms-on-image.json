@@ -1,0 +1,17 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/theme.json",
+    "version": 3,
+    "slug": "on-image",
+    "title": "Sur l'image",
+    "blockTypes": [
+        "core/post-terms"
+    ],
+    "styles": {
+        "css": "border-style: none; border-width: 0px; margin-top: -3rem; margin-bottom: 2rem; position: relative;z-index:2; ",
+        "elements": {
+            "link" :{
+                "css":"width: fit-content; padding: .2em .5em; background:var(--wp--preset--color--contrast-2)"
+            }
+        }
+    }
+}

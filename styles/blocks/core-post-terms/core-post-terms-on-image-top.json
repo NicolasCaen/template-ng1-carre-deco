@@ -1,0 +1,17 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/theme.json",
+    "version": 3,
+    "slug": "on-image-top",
+    "title": "Sur l'image en haut",
+    "blockTypes": [
+        "core/post-terms"
+    ],
+    "styles": {
+        "css": "border-style: none; border-width: 0px; margin-bottom: -3.5rem; margin-top: 1.5rem; position: relative;z-index:2; ",
+        "elements": {
+            "link" :{
+                "css":"width: fit-content; padding: .2em .5em; background:var(--wp--preset--color--contrast-3)"
+            }
+        }
+    }
+}
